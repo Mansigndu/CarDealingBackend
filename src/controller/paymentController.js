@@ -25,7 +25,7 @@ export async function createPayment(req, res) {
     } catch (error) {
         console.log(error);
         return res.status(500).json({
-            Message: "INTERNAL SERVER ERROR",
+            Message: "INTERNAL SERVER ERROR ",
             data: null,
             success: false
         });

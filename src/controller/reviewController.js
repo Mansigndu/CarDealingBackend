@@ -70,6 +70,7 @@ export async function getCarReviews(req, res) {
     }
     
 }
+
 export async function deleteReview(req, res) {
     const { id } = req.params;
 

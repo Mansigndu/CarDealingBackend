@@ -18,6 +18,7 @@ export async function Register(req, res) {
             })
         }
 
+        
         const hashpassword = await bcrypt.hash(password, 10)
 
 
